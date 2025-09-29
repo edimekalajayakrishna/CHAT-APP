@@ -1,0 +1,44 @@
+###post signin
+post http://localhost:3900/api/auth/signup
+Content-Type: application/json
+
+{
+    "fullName":"abhi",
+    "username":"abhiGajula",
+    "password":"07112004",
+    "ConfirmPassword":"07112004",
+    "gender":"male",
+    "profilePic":""
+}
+
+### post login
+post http://localhost:3900/api/auth/login
+Content-Type: application/json
+
+{
+    "username":"rk",
+    "password":"112005"
+}
+
+###endpoint for logout
+post http://localhost:3900/api/auth/logout
+Content-Type: application/json
+
+{
+    "username":"AbhiRam_G",
+    "password":"0712005"
+}
+
+###post message 
+post http://localhost:3900/api/message/send/67b8b55ef79876301d0c8160
+Content-Type: application/json
+
+{
+   "message":"hey man where ar e u"
+}
+
+###get messages
+get http://localhost:3900/api/message/67b8b55ef79876301d0c8160
+
+###end point to get all users
+get http://localhost:3900/api/users
